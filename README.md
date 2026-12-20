@@ -81,3 +81,8 @@ A book management project with API-based functionality for managing book-related
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arnab0054&show_icons=true&theme=tokyonight)
+
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab0054&layout=compact&theme=tokyonight)
