@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi 👋, I'm Arnab
 
-<!--
-**Arnab0054/Arnab0054** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### C++ Programmer | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about programming, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning **C++ and Data Structures & Algorithms**
+- 💻 Practicing programming and algorithmic problem-solving
+- 🎯 Working towards becoming a better software developer
+- 📚 Interested in Competitive Programming
+
+### 🛠️ Languages and Tools
+
+- **Language:** C++
+- **Compiler:** GCC
+- **Editor:** Visual Studio Code
+- **Version Control:** Git & GitHub
+
+### 📂 My Projects
+
+**1. C++ Programming Practice**
+
+A collection of C++ programming exercises and practice problems.
+
+🔗 [View Repository](https://github.com/Arnab0054/cpp-programming-practice)
+
+**2. Data Structures and Algorithms**
+
+Implementations and practice programs covering different data structures and algorithms using C++.
+
+🔗 [View Repository](https://github.com/Arnab0054/data-structures-and-algorithms)
+
+### 📫 Connect With Me
+
+- GitHub: [@Arnab0054](https://github.com/Arnab0054)
+
+---
+
+⭐ Thanks for visiting my profile!
+
+**Keep Learning | Keep Practicing | Keep Improving**
