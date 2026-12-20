@@ -76,3 +76,8 @@ A book management project with API-based functionality for managing book-related
 ⭐ Thanks for visiting my profile!
 
 **Keep Learning | Keep Building | Keep Improving**
+
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arnab0054&show_icons=true&theme=tokyonight)
