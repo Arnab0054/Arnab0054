@@ -1,41 +1,78 @@
 # Hi 👋, I'm Arnab
 
-### C++ Programmer | Aspiring Software Developer
+### Aspiring Software Developer | CSE Student at UIU
 
-Welcome to my GitHub profile! I'm passionate about programming, problem-solving, and learning new technologies.
+Welcome to my GitHub profile! I'm passionate about programming, software development, problem-solving, and learning new technologies.
 
-- 🌱 Currently learning **C++ and Data Structures & Algorithms**
-- 💻 Practicing programming and algorithmic problem-solving
-- 🎯 Working towards becoming a better software developer
-- 📚 Interested in Competitive Programming
+- 🎓 Computer Science and Engineering student at United International University (UIU).
+- 💻 Building practical projects and improving my programming skills.
+- 🎯 Interested in Software Development, Backend Development, and Competitive Programming.
+- 🌱 Always learning and exploring new technologies.
 
-### 🛠️ Languages and Tools
+## 🛠️ Technical Skills
 
-- **Language:** C++
-- **Compiler:** GCC
-- **Editor:** Visual Studio Code
-- **Version Control:** Git & GitHub
+### Programming Languages
+- C++
+- C
+- Java
+- Python
 
-### 📂 My Projects
+### Web Technologies
+- HTML5
+- CSS3
+- JavaScript
 
-**1. C++ Programming Practice**
+### Databases
+- MySQL
+- MongoDB
 
-A collection of C++ programming exercises and practice problems.
+### Development Tools
+- Git
+- GitHub
+- Visual Studio Code
+- Postman
+
+## 📂 My Projects
+
+### 1. C++ Programming Practice
+A collection of C++ programming exercises and practice problems to strengthen programming fundamentals.
 
 🔗 [View Repository](https://github.com/Arnab0054/cpp-programming-practice)
 
-**2. Data Structures and Algorithms**
-
-Implementations and practice programs covering different data structures and algorithms using C++.
+### 2. Data Structures and Algorithms
+Implementations and practice programs covering fundamental and advanced data structures and algorithms using C++.
 
 🔗 [View Repository](https://github.com/Arnab0054/data-structures-and-algorithms)
 
-### 📫 Connect With Me
+### 3. Freelancer Marketplace
+A freelancer marketplace project focused on connecting freelancers and clients.
 
-- GitHub: [@Arnab0054](https://github.com/Arnab0054)
+🔗 [View Repository](https://github.com/Arnab0054/Freelancer-Marketplace)
+
+### 4. Student Management API
+A project focused on student management through API-based operations.
+
+🔗 [View Repository](https://github.com/Arnab0054/student-management-api)
+
+### 5. Book Management API
+A book management project with API-based functionality for managing book-related information.
+
+🔗 [View Repository](https://github.com/Arnab0054/Book-Management-API)
+
+## 🎯 Current Goals
+
+- Strengthen Data Structures and Algorithms knowledge.
+- Improve problem-solving and coding skills.
+- Build practical software development projects.
+- Explore backend development and database technologies.
+- Prepare for a professional software development career.
+
+## 📫 Connect With Me
+
+- **GitHub:** [@Arnab0054](https://github.com/Arnab0054)
 
 ---
 
 ⭐ Thanks for visiting my profile!
 
-**Keep Learning | Keep Practicing | Keep Improving**
+**Keep Learning | Keep Building | Keep Improving**
