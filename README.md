@@ -99,6 +99,4 @@ A book management project with API-based functionality for managing book-related
 
 ## 💻 Most Used Languages
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab0054&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
+![Most Used Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Arnab0054&layout=compact&theme=tokyonight)
