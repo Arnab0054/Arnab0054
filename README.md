@@ -85,11 +85,6 @@ A book management project with API-based functionality for managing book-related
 -->
 
 
-## 💻 Most Used Languages
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=Arnab0054&layout=compact&theme=tokyonight&hide_border=true)
-
-
 
 ## 🔥 Contribution Streak
 
@@ -101,3 +96,7 @@ A book management project with API-based functionality for managing book-related
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Arnab0054&label=Profile%20Views&color=blue&style=flat)
 -->
+
+## 💻 Most Used Languages
+
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arnab0054&layout=compact&theme=tokyonight&hide_border=true)
